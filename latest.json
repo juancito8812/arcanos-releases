@@ -1,9 +1,9 @@
 {
-  "version": "2.9.1",
-  "versionCode": 20901,
-  "apkUrl": "https://github.com/juancito8812/arcanos-releases/releases/download/v2.9.1/app-release.apk",
-  "sha256": "9746962d52ed36e8cb19c44bdc498aa882a80e52dc58fdad11010c778f256d12",
-  "size": 50904919,
-  "notes": "Pinaculos: PDF recortado a la linea principal (A-D en profundidad).",
-  "releasedAt": "2026-12-05T22:46:00Z"
+  "version": "2.9.2",
+  "versionCode": 20902,
+  "apkUrl": "https://github.com/juancito8812/arcanos-releases/releases/download/v2.9.2/app-release.apk",
+  "sha256": "5b718a3cc58414118a256e5b5824319c310a4f0fb8679359998c9ed49a0bea96",
+  "size": 50909853,
+  "notes": "feat(update): actualizar desde el repo espejo publico (#5)",
+  "releasedAt": "2026-12-05T23:13:29Z"
 }
